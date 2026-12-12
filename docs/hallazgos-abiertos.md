@@ -119,8 +119,8 @@ Mario confirmó «Jannick» y se renombraron ficha y foto juntas).
 Resuelto el 2026-10-19: las
 fotos de estudio de Luciano Rodríguez, Adrián Martín, Mateo Sciancalepore, Alejandro
 Santiago, Agus Moreno, Hugo García e Israel Motos (y las de Kaua do Vale y Gonzalo Rodríguez, esta ya con la del Danubio, esa misma noche), y el club de Luciano, que es el
-Club Nacional de Football (su foto lleva el escudo «C.N. de F.»). Pendiente además: si «Lluis Quintero» es la
-forma correcta del nombre de Luis Quintero, renombrar ficha y foto juntas.
+Club Nacional de Football (su foto lleva el escudo «C.N. de F.»). La duda de si «Lluis Quintero» era la
+forma correcta del nombre de Luis Quintero queda sin efecto: dejó de mostrarse el 2026-12-12.
 
 ### Fotos de talentos en AVIF: más lentas con 4G lento (2026-10-01)
 
